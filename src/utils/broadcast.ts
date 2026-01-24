@@ -7,7 +7,6 @@ export const broadcast = (
 	exception: Socket,
 	message: IChatMessage,
 ) => {
-	console.log(connections.length);
 	connections.forEach((socket) => {
 		if (socket == exception) {
 			return;

@@ -1,6 +1,5 @@
-
 export interface IMessage {
-    sender: string;
-    content: string;
-    time?: number;
+	sender: string;
+	content: string;
+	time?: number;
 }

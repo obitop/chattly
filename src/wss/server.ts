@@ -42,7 +42,7 @@ function handleIO(io: Server) {
 }
 
 export function startIO(app: httpServer) {
-	const io = new Server(app);
+	const io = new Server(app, { connectionStateRecovery: {} });
 
 	const authNsp = io.of("/auth");
 

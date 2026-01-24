@@ -1,5 +1,5 @@
 import { MyJwtPayload } from "@/interfaces/MyJwtPayload.ts";
-import  jwt from "jsonwebtoken";
+import jwt from "jsonwebtoken";
 
 export default (payload: MyJwtPayload): string => {
 	const SECRET = "verystrongsecretdamn";
