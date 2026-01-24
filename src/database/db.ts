@@ -18,4 +18,4 @@ dataSource
 		console.log("failed to connect to db");
 	});
 
-export const userRepo =dataSource.getRepository(User)
+export const userRepo = dataSource.getRepository(User);

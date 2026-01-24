@@ -1,6 +1,3 @@
-
 import { userRepo } from "./db.ts";
 
-export class userDao {
-
-}
+export class userDao {}

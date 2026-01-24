@@ -1,6 +1,6 @@
 export interface IChatMessage {
-    sender: string;
-    token: string;
-    content: string;
-    time?: number;
+	sender: string;
+	token: string;
+	content: string;
+	time?: number;
 }

@@ -1,4 +1,4 @@
 export interface MyJwtPayload {
-    userId: number;
-    username: string;
+	userId: number;
+	username: string;
 }
